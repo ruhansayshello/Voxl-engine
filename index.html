@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>voxlweb — VOXL WebGL2 & WebGPU Micro-Voxel Engine</title>
+    <link rel="icon" href="./favicon.ico" />
+    <meta name="theme-color" content="#0f1318" />
+    <meta name="description" content="VOXL standalone WebGL2 & WebGPU micro-voxel engine with a playable 5cm sandbox demo and developer API guide." />
+    <meta property="og:title" content="voxlweb — VOXL WebGL2 & WebGPU Micro-Voxel Engine" />
+    <meta property="og:description" content="VOXL standalone WebGL2 & WebGPU micro-voxel engine with a playable 5cm sandbox demo and developer API guide." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-state="booting">
+    <div id="root">
+      <div class="voxl-boot-loader">
+        <div class="voxl-boot-title">VOXL</div>
+        <div id="voxl-boot-status" class="voxl-boot-status">Loading engine guide...</div>
+      </div>
+    </div>
+    <script>
+      window.addEventListener('error', function (e) {
+        var el = document.getElementById('voxl-boot-status');
+        if (el) el.textContent = 'Boot error: ' + (e.message || 'Unknown error');
+      });
+      window.addEventListener('unhandledrejection', function (e) {
+        var el = document.getElementById('voxl-boot-status');
+        if (el) el.textContent = 'Boot rejection: ' + (e.reason && e.reason.message ? e.reason.message : String(e.reason || 'Unknown'));
+      });
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

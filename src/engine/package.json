@@ -1,0 +1,16 @@
+{
+  "name": "@voxl/engine",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./index.ts",
+    "./math": "./math/index.ts",
+    "./world": "./world/index.ts",
+    "./voxel": "./voxel/index.ts",
+    "./renderers": "./renderers/index.ts",
+    "./postprocessing": "./postprocessing/index.ts",
+    "./perf": "./perf/index.ts",
+    "./ui": "./ui/index.ts"
+  }
+}

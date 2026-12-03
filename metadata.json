@@ -1,0 +1,8 @@
+{
+  "name": "voxlweb",
+  "description": "VOXL standalone WebGL2 & WebGPU micro-voxel engine with a playable 5cm sandbox demo and developer API guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
