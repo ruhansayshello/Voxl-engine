@@ -1,5 +1,5 @@
-import type { BufferGeometry } from '../core/BufferGeometry';
-import type { BatchableChunk, ChunkBatchRenderer } from './ChunkBatchRenderer';
+import type { BufferGeometry } from '../core/BufferGeometry.js';
+import type { BatchableChunk, ChunkBatchRenderer } from './ChunkBatchRenderer.js';
 
 export interface StreamableTileDescriptor {
   key: string;

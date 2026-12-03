@@ -1,6 +1,6 @@
-import type { BufferGeometry, GeometryGroup } from '../../core/BufferGeometry';
-import type { Object3D } from '../../core/Object3D';
-import type { Material } from '../../materials/Material';
+import type { BufferGeometry, GeometryGroup } from '../../core/BufferGeometry.js';
+import type { Object3D } from '../../core/Object3D.js';
+import type { Material } from '../../materials/Material.js';
 
 export interface RenderItem {
   id: number;

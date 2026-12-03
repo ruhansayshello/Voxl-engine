@@ -1,16 +1,16 @@
-import { SRGBColorSpace } from '../math';
-import { ShaderMaterial, type IUniform } from '../materials/ShaderMaterial';
+import { SRGBColorSpace } from '../math/index.js';
+import { ShaderMaterial, type IUniform } from '../materials/ShaderMaterial.js';
 import {
   ACESFilmicToneMapping,
   CineonToneMapping,
   LinearToneMapping,
   NoToneMapping,
   ReinhardToneMapping,
-} from '../renderers/webgl/constants';
-import type { WebGLRenderer } from '../renderers/WebGLRenderer';
-import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget';
-import { FullScreenQuad } from './FullScreenQuad';
-import { Pass } from './Pass';
+} from '../renderers/webgl/constants.js';
+import type { WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget.js';
+import { FullScreenQuad } from './FullScreenQuad.js';
+import { Pass } from './Pass.js';
 
 const OUTPUT_VERTEX_SHADER = `varying vec2 vUv;
 void main() {

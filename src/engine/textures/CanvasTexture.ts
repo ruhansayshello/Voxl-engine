@@ -1,11 +1,11 @@
-import { NoColorSpace, type ColorSpace } from '../math';
+import { NoColorSpace, type ColorSpace } from '../math/index.js';
 import {
   ClampToEdgeWrapping,
   LinearFilter,
   RGBAFormat,
   UnsignedByteType,
-} from '../renderers/webgl/constants';
-import { Texture, UVMapping } from './Texture';
+} from '../renderers/webgl/constants.js';
+import { Texture, UVMapping } from './Texture.js';
 
 export class CanvasTexture extends Texture {
   readonly isCanvasTexture = true;

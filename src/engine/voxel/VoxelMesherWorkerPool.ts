@@ -1,11 +1,11 @@
-import type { BufferGeometry } from '../core/BufferGeometry';
-import { perfProfiler } from '../perf/PerfProfiler';
+import type { BufferGeometry } from '../core/BufferGeometry.js';
+import { perfProfiler } from '../perf/PerfProfiler.js';
 import {
   buildVoxelChunkMeshData,
   createGeometryFromRawVoxelMesh,
   type RawVoxelChunkMeshData,
   type VoxelMesherPaletteEntry,
-} from './VoxelMesher';
+} from './VoxelMesher.js';
 
 export interface VoxelMesherWorkerPoolOptions {
   /** Number of background workers. Defaults to 1..2 (tuned for dual-core Pentium / iGPU targets). */

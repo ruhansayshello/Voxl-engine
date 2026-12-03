@@ -1,4 +1,4 @@
-import { Color, Matrix3, Matrix4, Vector2, Vector3, Vector4 } from '../../math';
+import { Color, Matrix3, Matrix4, Vector2, Vector3, Vector4 } from '../../math/index.js';
 
 export interface TextureBinder {
   allocateTextureUnit(): number;

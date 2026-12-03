@@ -1,6 +1,6 @@
-import { Color, type ColorRepresentation } from '../../math';
-import type { Scene } from '../../scenes/Scene';
-import type { WebGLState } from './WebGLState';
+import { Color, type ColorRepresentation } from '../../math/index.js';
+import type { Scene } from '../../scenes/Scene.js';
+import type { WebGLState } from './WebGLState.js';
 
 export interface BackgroundRendererHost {
   autoClear: boolean;

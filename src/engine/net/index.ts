@@ -35,14 +35,14 @@ export {
   type ServerPongMessage,
   type ServerErrorMessage,
   type ServerToClientMessage,
-} from './protocol';
+} from './protocol.js';
 
 export {
   VoxelMultiplayerServer,
   NET_SOCKET_OPEN,
   type NetSocketLike,
   type VoxelMultiplayerServerOptions,
-} from './VoxelMultiplayerServer';
+} from './VoxelMultiplayerServer.js';
 
 export {
   VoxelNetClient,
@@ -53,6 +53,6 @@ export {
   type BrowserWebSocketLike,
   type VoxelNetClientOptions,
   type VoxelNetClientEventMap,
-} from './VoxelNetClient';
+} from './VoxelNetClient.js';
 
-export { RemotePlayerAvatar, RemoteAvatarManager } from './RemotePlayerAvatar';
+export { RemotePlayerAvatar, RemoteAvatarManager } from './RemotePlayerAvatar.js';

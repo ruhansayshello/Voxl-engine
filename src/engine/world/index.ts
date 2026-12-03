@@ -26,4 +26,4 @@ export {
   type VoxelWorldStepOptions,
   type VoxelWorldOptions,
   type AcquireChunkSlotOptions,
-} from './VoxelWorld';
+} from './VoxelWorld.js';

@@ -1,13 +1,13 @@
-import { NoColorSpace, Vector4, type ColorSpace } from '../math';
-import { EventDispatcher } from '../core/EventDispatcher';
+import { NoColorSpace, Vector4, type ColorSpace } from '../math/index.js';
+import { EventDispatcher } from '../core/EventDispatcher.js';
 import {
   ClampToEdgeWrapping,
   LinearFilter,
   RGBAFormat,
   UnsignedByteType,
-} from './webgl/constants';
-import { Texture, UVMapping } from '../textures/Texture';
-import type { DepthTexture } from '../textures/DepthTexture';
+} from './webgl/constants.js';
+import { Texture, UVMapping } from '../textures/Texture.js';
+import type { DepthTexture } from '../textures/DepthTexture.js';
 
 export interface WebGLRenderTargetOptions {
   wrapS?: number;

@@ -1,5 +1,5 @@
-import { Color, Matrix4, Vector3 } from '../../math';
-import type { Object3D } from '../../core/Object3D';
+import { Color, Matrix4, Vector3 } from '../../math/index.js';
+import type { Object3D } from '../../core/Object3D.js';
 
 export interface LightShadowLike {
   camera: Object3D & {

@@ -1,14 +1,14 @@
-import { Color, Sphere, Vector2, Vector3, type ColorRepresentation } from '../math';
-import { Float32BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import type { RaycasterLike } from '../core/Mesh';
-import { Object3D } from '../core/Object3D';
-import { LineBasicMaterial } from '../materials/LineBasicMaterial';
-import { PointsMaterial } from '../materials/PointsMaterial';
-import { SpriteMaterial } from '../materials/ExtendedMaterials';
-import type { Material } from '../materials/Material';
-import { Line } from './Line';
-import { LineSegments } from './LineSegments';
+import { Color, Sphere, Vector2, Vector3, type ColorRepresentation } from '../math/index.js';
+import { Float32BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import type { RaycasterLike } from '../core/Mesh.js';
+import { Object3D } from '../core/Object3D.js';
+import { LineBasicMaterial } from '../materials/LineBasicMaterial.js';
+import { PointsMaterial } from '../materials/PointsMaterial.js';
+import { SpriteMaterial } from '../materials/ExtendedMaterials.js';
+import type { Material } from '../materials/Material.js';
+import { Line } from './Line.js';
+import { LineSegments } from './LineSegments.js';
 
 let _spriteGeometry: BufferGeometry | null = null;
 

@@ -1,11 +1,11 @@
-import { NoColorSpace, type ColorSpace } from '../math';
+import { NoColorSpace, type ColorSpace } from '../math/index.js';
 import {
   ClampToEdgeWrapping,
   NearestFilter,
   RGBAFormat,
   UnsignedByteType,
-} from '../renderers/webgl/constants';
-import { Texture, UVMapping, type DataTextureImage } from './Texture';
+} from '../renderers/webgl/constants.js';
+import { Texture, UVMapping, type DataTextureImage } from './Texture.js';
 
 export class DataTexture extends Texture {
   readonly isDataTexture = true;

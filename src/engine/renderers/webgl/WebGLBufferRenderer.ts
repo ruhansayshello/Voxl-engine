@@ -1,4 +1,4 @@
-import type { GLBufferRecord } from './WebGLAttributes';
+import type { GLBufferRecord } from './WebGLAttributes.js';
 
 export interface RendererInfoCounters {
   calls: number;

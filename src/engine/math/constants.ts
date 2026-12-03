@@ -4,7 +4,7 @@ import {
   NoColorSpace,
   SRGBColorSpace,
   LinearSRGBColorSpace,
-} from '../constants';
+} from '../constants.js';
 
 export {
   WebGLCoordinateSystem,

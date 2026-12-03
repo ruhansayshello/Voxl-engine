@@ -9,6 +9,7 @@ import {
   MeshLambertMaterial,
   PerspectiveCamera,
   Scene,
+  SilhouetteLightVolumes,
   VOXEL_MAT_DIRT,
   VOXEL_MAT_GLASS,
   VOXEL_MAT_GRASS,
@@ -327,6 +328,24 @@ export function mountVoxlLivePreview(
   silhouetteShadows.update();
   scene.add(silhouetteShadows.mesh);
 
+  const lightVolumes = new SilhouetteLightVolumes({
+    getVoxel: (x, y, z) => world.getVoxel(x, y, z),
+    isTranslucent: (id) => id === PREVIEW_BLOCKS.CRYSTAL,
+    getTranslucentColor: () => 0xfbbf24,
+    sunDirection: sun.position.clone().normalize(),
+    preset: 'balanced',
+  });
+  lightVolumes.registerSlice('island-0,0', {
+    originX: 0,
+    originY: 10,
+    originZ: 0,
+    sizeX: PREVIEW_CHUNK_X,
+    sizeY: PREVIEW_CHUNK_Y - 10,
+    sizeZ: PREVIEW_CHUNK_Z,
+  });
+  lightVolumes.update();
+  scene.add(lightVolumes.group);
+
   const defaultOrbit = {
     yaw: 0.72,
     pitch: 0.42,
@@ -475,6 +494,7 @@ export function mountVoxlLivePreview(
       chunkGeo.dispose();
       batcher.dispose();
       silhouetteShadows.dispose();
+      lightVolumes.dispose();
       potatoMat.dispose();
       lambertMat.dispose();
       wireframeMat.dispose();

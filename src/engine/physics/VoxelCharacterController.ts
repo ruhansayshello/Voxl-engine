@@ -1,4 +1,4 @@
-import { Vector3 } from '../math';
+import { Vector3 } from '../math/index.js';
 
 export interface CharacterInputState {
   forward: number; // -1..1

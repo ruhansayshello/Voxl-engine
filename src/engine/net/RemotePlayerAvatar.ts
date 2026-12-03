@@ -1,9 +1,9 @@
-import { Group } from '../core/Group';
-import { Mesh } from '../core/Mesh';
-import { BoxGeometry } from '../geometries/Geometries';
-import { MeshLambertMaterial } from '../materials/MeshLambertMaterial';
-import type { Scene } from '../scenes/Scene';
-import type { InterpolatedRemotePlayer } from './VoxelNetClient';
+import { Group } from '../core/Group.js';
+import { Mesh } from '../core/Mesh.js';
+import { BoxGeometry } from '../geometries/Geometries.js';
+import { MeshLambertMaterial } from '../materials/MeshLambertMaterial.js';
+import type { Scene } from '../scenes/Scene.js';
+import type { InterpolatedRemotePlayer } from './VoxelNetClient.js';
 
 /**
  * Lightweight procedural voxel-style 3D avatar (1.68m human scale matching MicroVoxelPlayer).

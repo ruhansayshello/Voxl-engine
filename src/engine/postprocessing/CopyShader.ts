@@ -1,4 +1,4 @@
-import type { IUniform } from '../materials/ShaderMaterial';
+import type { IUniform } from '../materials/ShaderMaterial.js';
 
 export interface ShaderDefinition {
   name?: string;

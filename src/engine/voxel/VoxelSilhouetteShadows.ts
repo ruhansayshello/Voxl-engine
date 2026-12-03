@@ -1,11 +1,11 @@
-import { Color, Vector3, type ColorRepresentation, type Vector3Like } from '../math';
-import { BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { DoubleSide } from '../core/constants';
-import { ShaderMaterial } from '../materials/ShaderMaterial';
-import { Mesh } from '../core/Mesh';
-import type { VoxelWorld } from '../world/VoxelWorld';
-import { raycastVoxels } from './VoxelMesher';
+import { Color, Vector3, type ColorRepresentation, type Vector3Like } from '../math/index.js';
+import { BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { DoubleSide } from '../core/constants.js';
+import { ShaderMaterial } from '../materials/ShaderMaterial.js';
+import { Mesh } from '../core/Mesh.js';
+import type { VoxelWorld } from '../world/VoxelWorld.js';
+import { raycastVoxels } from './VoxelMesher.js';
 
 export type VoxelGraphicsPresetId = 'low' | 'balanced' | 'high';
 

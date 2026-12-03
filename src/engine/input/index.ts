@@ -4,4 +4,4 @@ export {
   type InputActionBindings,
   type InputActionName,
   type InputManagerOptions,
-} from './InputManager';
+} from './InputManager.js';

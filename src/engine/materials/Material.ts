@@ -1,4 +1,4 @@
-import { Color, Euler, Plane, Vector2, Vector3, Vector4, type ColorRepresentation } from '../math';
+import { Color, Euler, Plane, Vector2, Vector3, Vector4, type ColorRepresentation } from '../math/index.js';
 import {
   AddEquation,
   AlwaysStencilFunc,
@@ -8,9 +8,9 @@ import {
   NormalBlending,
   OneMinusSrcAlphaFactor,
   SrcAlphaFactor,
-} from '../core/constants';
-import { EventDispatcher } from '../core/EventDispatcher';
-import { generateUUID } from '../core/Object3D';
+} from '../core/constants.js';
+import { EventDispatcher } from '../core/EventDispatcher.js';
+import { generateUUID } from '../core/Object3D.js';
 
 export interface TextureLike {
   isTexture?: boolean;

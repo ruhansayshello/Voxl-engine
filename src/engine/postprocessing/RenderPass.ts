@@ -1,9 +1,9 @@
-import { Color, type ColorRepresentation } from '../math';
-import type { Material } from '../materials/Material';
-import type { Scene } from '../scenes/Scene';
-import type { RenderCameraLike, WebGLRenderer } from '../renderers/WebGLRenderer';
-import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget';
-import { Pass } from './Pass';
+import { Color, type ColorRepresentation } from '../math/index.js';
+import type { Material } from '../materials/Material.js';
+import type { Scene } from '../scenes/Scene.js';
+import type { RenderCameraLike, WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget.js';
+import { Pass } from './Pass.js';
 
 export class RenderPass extends Pass {
   scene: Scene;

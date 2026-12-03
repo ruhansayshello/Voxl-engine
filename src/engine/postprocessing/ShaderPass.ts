@@ -1,9 +1,9 @@
-import { cloneUniforms, ShaderMaterial, type IUniform } from '../materials/ShaderMaterial';
-import type { WebGLRenderer } from '../renderers/WebGLRenderer';
-import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget';
-import type { ShaderDefinition } from './CopyShader';
-import { FullScreenQuad } from './FullScreenQuad';
-import { Pass } from './Pass';
+import { cloneUniforms, ShaderMaterial, type IUniform } from '../materials/ShaderMaterial.js';
+import type { WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget.js';
+import type { ShaderDefinition } from './CopyShader.js';
+import { FullScreenQuad } from './FullScreenQuad.js';
+import { Pass } from './Pass.js';
 
 export class ShaderPass extends Pass {
   textureID: string;

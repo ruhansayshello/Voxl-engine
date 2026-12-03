@@ -1,4 +1,4 @@
-import type { VoxelSoundGroup } from '../voxel/VoxelBlockRegistry';
+import type { VoxelSoundGroup } from '../voxel/VoxelBlockRegistry.js';
 
 export interface AudioVec3Like {
   x: number;

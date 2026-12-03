@@ -1,4 +1,4 @@
-import type { VoxelBlockRegistry } from './VoxelBlockRegistry';
+import type { VoxelBlockRegistry } from './VoxelBlockRegistry.js';
 
 export interface VoxelLightEngineOptions {
   sizeX: number;

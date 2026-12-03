@@ -1,4 +1,4 @@
-import { Color, type ColorRepresentation } from '../math';
+import { Color, type ColorRepresentation } from '../math/index.js';
 
 export interface FogJSON {
   type: 'Fog';

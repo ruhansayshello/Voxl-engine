@@ -1,8 +1,8 @@
-import type { Matrix4Like, Vector3Like } from './constants';
-import { Matrix3 } from './Matrix3';
-import { Vector3 } from './Vector3';
-import type { Box3 } from './Box3';
-import type { Sphere } from './Sphere';
+import type { Matrix4Like, Vector3Like } from './constants.js';
+import { Matrix3 } from './Matrix3.js';
+import { Vector3 } from './Vector3.js';
+import type { Box3 } from './Box3.js';
+import type { Sphere } from './Sphere.js';
 
 export interface Line3Like {
   start: Vector3;

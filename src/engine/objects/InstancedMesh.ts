@@ -1,8 +1,8 @@
-import { Box3, Color, Matrix4, Sphere } from '../math';
-import type { BufferGeometryLike, MaterialLike } from '../core/Mesh';
-import { Mesh } from '../core/Mesh';
-import { InstancedBufferAttribute } from '../core/InstancedBufferAttribute';
-import { DynamicDrawUsage } from '../core/constants';
+import { Box3, Color, Matrix4, Sphere } from '../math/index.js';
+import type { BufferGeometryLike, MaterialLike } from '../core/Mesh.js';
+import { Mesh } from '../core/Mesh.js';
+import { InstancedBufferAttribute } from '../core/InstancedBufferAttribute.js';
+import { DynamicDrawUsage } from '../core/constants.js';
 
 const _instanceLocalMatrix = new Matrix4();
 const _box3 = new Box3();

@@ -24,6 +24,7 @@ import {
   Quaternion,
   RemoteAvatarManager,
   Scene,
+  SilhouetteLightVolumes,
   SpatialAudioEngine,
   Sphere,
   UILifecycleScope,
@@ -354,18 +355,57 @@ export function mountMicroVoxelPlayground(
   silhouetteShadows.update(sunDir);
   scene.add(silhouetteShadows.mesh);
 
+  const lightVolumes = new SilhouetteLightVolumes({
+    getVoxel: (gx, gy, gz) =>
+      store.getVoxel(
+        gx * SHADOW_GRID_STEP,
+        CLEARING_Y_OFFSET_VOXELS + gy * SHADOW_GRID_STEP,
+        gz * SHADOW_GRID_STEP,
+      ),
+    isTranslucent: (id) => id === BLOCKS.LANTERN,
+    isOpaque: (id) =>
+      id !== BLOCKS.AIR &&
+      id !== BLOCKS.WATER &&
+      id !== BLOCKS.LANTERN,
+    getTranslucentColor: () => 0xfbbf24,
+    sunDirection: sunDir,
+    voxelScale: SHADOW_VOXEL_SCALE,
+    worldOffset: { x: 0, y: CLEARING_Y_OFFSET_VOXELS * VOXEL_SIZE, z: 0 },
+    preset: 'balanced',
+    shaftMaterialOptions: {
+      fogEnabled: true,
+      fogNear: initialViewPreset.fogNear,
+      fogFar: initialViewPreset.fogFar,
+    },
+    bounceMaterialOptions: {
+      fogEnabled: true,
+      fogNear: initialViewPreset.fogNear,
+      fogFar: initialViewPreset.fogFar,
+    },
+  });
+  lightVolumes.registerSlice('clearing-core', {
+    originX: -12,
+    originY: 0,
+    originZ: -12,
+    sizeX: 24,
+    sizeY: 16,
+    sizeZ: 24,
+  });
+  lightVolumes.update(sunDir, 0);
+  scene.add(lightVolumes.group);
+
   let editRevision = 0;
   const pendingWorkerEdits: NetVoxelEdit[] = [];
   const recordVoxelEdit = (vx: number, vy: number, vz: number, blockId: number): void => {
     store.setVoxel(vx, vy, vz, blockId);
     pendingWorkerEdits.push({ x: vx, y: vy, z: vz, blockId });
     editRevision++;
-    // Enqueue into VoxelSilhouetteShadows deferred breaking queue
-    silhouetteShadows.queueVoxelEdit(
-      Math.floor(vx / SHADOW_GRID_STEP),
-      Math.floor((vy - CLEARING_Y_OFFSET_VOXELS) / SHADOW_GRID_STEP),
-      Math.floor(vz / SHADOW_GRID_STEP),
-    );
+    // Enqueue into VoxelSilhouetteShadows & SilhouetteLightVolumes deferred breaking queues
+    const gx = Math.floor(vx / SHADOW_GRID_STEP);
+    const gy = Math.floor((vy - CLEARING_Y_OFFSET_VOXELS) / SHADOW_GRID_STEP);
+    const gz = Math.floor(vz / SHADOW_GRID_STEP);
+    silhouetteShadows.queueVoxelEdit(gx, gy, gz);
+    lightVolumes.queueVoxelEdit(gx, gy, gz);
   };
   const flushWorkerEdits = (): void => {
     if (pendingWorkerEdits.length > 0) {
@@ -994,6 +1034,14 @@ export function mountMicroVoxelPlayground(
     silhouetteShadows.material.uniforms.uFogFar.value = view.fogFar;
     silhouetteShadows.material.uniformsNeedUpdate = true;
     silhouetteShadows.update(sunDir);
+
+    lightVolumes.shaftMaterial.uniforms.uFogNear.value = view.fogNear;
+    lightVolumes.shaftMaterial.uniforms.uFogFar.value = view.fogFar;
+    lightVolumes.shaftMaterial.uniformsNeedUpdate = true;
+    lightVolumes.bounceMaterial.uniforms.uFogNear.value = view.fogNear;
+    lightVolumes.bounceMaterial.uniforms.uFogFar.value = view.fogFar;
+    lightVolumes.bounceMaterial.uniformsNeedUpdate = true;
+    lightVolumes.update(sunDir);
   };
 
   const cycleGraphicsPreset = (): void => {
@@ -1002,6 +1050,8 @@ export function mountMicroVoxelPlayground(
     graphicsPresetSig.value = nextPreset;
     silhouetteShadows.applyGraphicsPreset(nextPreset);
     silhouetteShadows.update(sunDir);
+    lightVolumes.applyGraphicsPreset(nextPreset);
+    lightVolumes.update(sunDir);
   };
 
   const cycleSkyPreset = (): void => {
@@ -2272,6 +2322,7 @@ export function mountMicroVoxelPlayground(
 
     const renderStart = performance.now();
     silhouetteShadows.update(sunDir);
+    lightVolumes.update(sunDir, elapsed);
     nearBatcher.update(null, camera);
     lodBatcher.update(null, camera);
     renderer.render(scene, camera);
@@ -2371,6 +2422,7 @@ export function mountMicroVoxelPlayground(
       nearBatcher.dispose();
       lodBatcher.dispose();
       silhouetteShadows.dispose();
+      lightVolumes.dispose();
       batchMat.dispose();
       renderer.dispose();
       scope.dispose();

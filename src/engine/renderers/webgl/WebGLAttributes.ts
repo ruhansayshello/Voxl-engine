@@ -1,4 +1,4 @@
-import type { BufferAttribute, TypedArray } from '../../core/BufferAttribute';
+import type { BufferAttribute, TypedArray } from '../../core/BufferAttribute.js';
 
 export interface GLBufferRecord {
   buffer: WebGLBuffer;

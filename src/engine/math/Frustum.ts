@@ -5,12 +5,12 @@ import {
   type CoordinateSystem,
   type Matrix4Like,
   type Vector3Like,
-} from './constants';
-import type { Box3 } from './Box3';
-import { Matrix4 } from './Matrix4';
-import { Plane } from './Plane';
-import { Sphere } from './Sphere';
-import { Vector3 } from './Vector3';
+} from './constants.js';
+import type { Box3 } from './Box3.js';
+import { Matrix4 } from './Matrix4.js';
+import { Plane } from './Plane.js';
+import { Sphere } from './Sphere.js';
+import { Vector3 } from './Vector3.js';
 
 export interface FrustumObjectLike {
   matrixWorld: Matrix4Like;

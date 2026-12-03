@@ -1,5 +1,5 @@
-import { Matrix4, Ray, Vector3 } from '../math';
-import { Layers, type Object3D } from '../core/Object3D';
+import { Matrix4, Ray, Vector3 } from '../math/index.js';
+import { Layers, type Object3D } from '../core/Object3D.js';
 
 export interface RaycasterCameraLike extends Object3D {
   isPerspectiveCamera?: boolean;

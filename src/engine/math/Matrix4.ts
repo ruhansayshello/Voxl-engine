@@ -5,10 +5,10 @@ import {
   type Matrix4Like,
   type Vector3Like,
   type Vector4Like,
-} from './constants';
-import type { Euler } from './Euler';
-import type { Matrix3 } from './Matrix3';
-import { Vector3 } from './Vector3';
+} from './constants.js';
+import type { Euler } from './Euler.js';
+import type { Matrix3 } from './Matrix3.js';
+import { Vector3 } from './Vector3.js';
 
 let _scratchV: Vector3 | undefined;
 let _scratchX: Vector3 | undefined;

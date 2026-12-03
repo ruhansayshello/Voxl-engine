@@ -1,14 +1,14 @@
-import { Box3, Frustum, Matrix3, Matrix4, Sphere, Vector3 } from '../math';
-import { BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { DynamicDrawUsage } from '../core/constants';
-import { Mesh } from '../core/Mesh';
-import type { Material } from '../materials/Material';
-import type { RenderCameraLike, RenderableObjectLike, WebGLRenderer } from '../renderers/WebGLRenderer';
-import type { Scene } from '../scenes/Scene';
-import type { GPUChunkCuller } from './GPUChunkCuller';
-import type { HorizonOcclusionCuller } from './HorizonOcclusionCuller';
-import { createVoxelPotatoMaterial } from './VoxelPotatoShader';
+import { Box3, Frustum, Matrix3, Matrix4, Sphere, Vector3 } from '../math/index.js';
+import { BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { DynamicDrawUsage } from '../core/constants.js';
+import { Mesh } from '../core/Mesh.js';
+import type { Material } from '../materials/Material.js';
+import type { RenderCameraLike, RenderableObjectLike, WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import type { Scene } from '../scenes/Scene.js';
+import type { GPUChunkCuller } from './GPUChunkCuller.js';
+import type { HorizonOcclusionCuller } from './HorizonOcclusionCuller.js';
+import { createVoxelPotatoMaterial } from './VoxelPotatoShader.js';
 
 export interface BatchableChunk {
   id?: number | string;

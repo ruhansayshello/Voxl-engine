@@ -1,5 +1,5 @@
-import { clamp, type Matrix4Like, type Vector3Like, type Vector4Like } from './constants';
-import type { Euler } from './Euler';
+import { clamp, type Matrix4Like, type Vector3Like, type Vector4Like } from './constants.js';
+import type { Euler } from './Euler.js';
 
 export class Quaternion {
   readonly isQuaternion = true;

@@ -1,6 +1,6 @@
-import { clamp, type Matrix4Like, type Vector3Like } from './constants';
-import { Matrix4 } from './Matrix4';
-import { Quaternion } from './Quaternion';
+import { clamp, type Matrix4Like, type Vector3Like } from './constants.js';
+import { Matrix4 } from './Matrix4.js';
+import { Quaternion } from './Quaternion.js';
 
 export type EulerOrder = 'XYZ' | 'YXZ' | 'ZXY' | 'ZYX' | 'YZX' | 'XZY';
 

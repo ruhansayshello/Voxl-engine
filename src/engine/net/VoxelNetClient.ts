@@ -12,7 +12,7 @@ import {
   type ServerVoxelBatchMessage,
   type ServerWelcomeMessage,
   type ServerWorldSeedMessage,
-} from './protocol';
+} from './protocol.js';
 
 export interface InterpolatedRemotePlayer {
   id: string;

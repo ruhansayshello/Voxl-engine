@@ -14,21 +14,21 @@ export {
   setVoxelMaterialPaletteEntry,
   type VoxelMaterialSpec,
   type VoxelPotatoMaterialOptions,
-} from './VoxelPotatoShader';
+} from './VoxelPotatoShader.js';
 
 export {
   ChunkBatchRenderer,
   type BatchableChunk,
   type ChunkBatchRendererOptions,
   type ChunkBufferSlot,
-} from './ChunkBatchRenderer';
+} from './ChunkBatchRenderer.js';
 
-export { GPUChunkCuller } from './GPUChunkCuller';
+export { GPUChunkCuller } from './GPUChunkCuller.js';
 
 export {
   HorizonOcclusionCuller,
   type HorizonOcclusionCullerOptions,
-} from './HorizonOcclusionCuller';
+} from './HorizonOcclusionCuller.js';
 
 export {
   DEFAULT_SUBCHUNK_SIZE,
@@ -45,13 +45,13 @@ export {
   type RawVoxelChunkMeshData,
   type VoxelDDARaycastHit,
   type VoxelMesherPaletteEntry,
-} from './VoxelMesher';
+} from './VoxelMesher.js';
 
 export {
   VoxelMesherWorkerPool,
   type VoxelMesherWorkerPoolOptions,
   type WorkerMeshChunkRequest,
-} from './VoxelMesherWorkerPool';
+} from './VoxelMesherWorkerPool.js';
 
 export {
   VOLUME_WAKE_MAX_SLOTS,
@@ -62,7 +62,7 @@ export {
   type AddWakePointOptions,
   type EmitShockwaveOptions,
   type WakeUniformTarget,
-} from './VolumeWakeField';
+} from './VolumeWakeField.js';
 
 export {
   CLOUD_VERTEX_SHADER,
@@ -76,25 +76,25 @@ export {
   type CloudRingEntityOptions,
   type CloudLODSystemOptions,
   type CloudAtmosphereOptions,
-} from './CloudLODSystem';
+} from './CloudLODSystem.js';
 
 export {
   VoxelBlockRegistry,
   type VoxelBlockDefinition,
   type VoxelSoundGroup,
-} from './VoxelBlockRegistry';
+} from './VoxelBlockRegistry.js';
 
 export {
   VoxelLightEngine,
   type VoxelLightEngineOptions,
-} from './VoxelLightEngine';
+} from './VoxelLightEngine.js';
 
 export {
   ChunkStreamManager,
   type StreamableTileDescriptor,
   type StreamableTileRecord,
   type ChunkStreamLayerOptions,
-} from './ChunkStreamManager';
+} from './ChunkStreamManager.js';
 
 export {
   VoxelDeltaStore,
@@ -106,14 +106,14 @@ export {
   deserializeVoxelEdits,
   type StoredVoxelEdit,
   type VoxelStorageAdapter,
-} from './VoxelStorage';
+} from './VoxelStorage.js';
 
 export {
   parseVoxFile,
   buildVoxMeshGeometry,
   type VoxModelVoxel,
   type ParsedVoxModel,
-} from './VoxImporter';
+} from './VoxImporter.js';
 
 export {
   VOXEL_GRAPHICS_PRESETS,
@@ -132,6 +132,33 @@ export {
   type DetectSilhouetteEdgesOptions,
   type ProjectSilhouetteEdgesOptions,
   type VoxelSilhouetteShadowsOptions,
-} from './VoxelSilhouetteShadows';
+} from './VoxelSilhouetteShadows.js';
+
+export {
+  GOD_RAY_SHAFT_VERTEX_SHADER,
+  GOD_RAY_SHAFT_FRAGMENT_SHADER,
+  GI_BOUNCE_PATCH_VERTEX_SHADER,
+  GI_BOUNCE_PATCH_FRAGMENT_SHADER,
+  GodRayShaftMesh,
+  SilhouetteLightVolumes,
+  createGodRayShaftMaterial,
+  createBouncePatchMaterial,
+  detectOpeningSilhouettes,
+  projectOpeningLightVolumes,
+  type GodRayShaftMaterialOptions,
+  type BouncePatchMaterialOptions,
+  type OpeningKind,
+  type DetectedVoxelOpeningCell,
+  type OpeningPerimeterEdgeSegment,
+  type ProjectedSunbeamShaftQuad,
+  type ProjectedLightPatch,
+  type FakeGIBounceCard,
+  type DetectOpeningSilhouettesOptions,
+  type DetectedOpeningsResult,
+  type ProjectOpeningLightVolumesOptions,
+  type ProjectedLightVolumeData,
+  type SilhouetteLightVolumesOptions,
+} from './SilhouetteLightVolumes.js';
+
 
 

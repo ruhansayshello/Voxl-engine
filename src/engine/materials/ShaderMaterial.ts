@@ -1,6 +1,6 @@
-import { Color, Matrix3, Matrix4, Quaternion, Vector2, Vector3, Vector4 } from '../math';
-import type { GLSLVersion } from '../core/constants';
-import { Material, type MaterialParameters, type TextureLike } from './Material';
+import { Color, Matrix3, Matrix4, Quaternion, Vector2, Vector3, Vector4 } from '../math/index.js';
+import type { GLSLVersion } from '../core/constants.js';
+import { Material, type MaterialParameters, type TextureLike } from './Material.js';
 
 export interface IUniform<T = unknown> {
   value: T;

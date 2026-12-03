@@ -3,11 +3,11 @@ export {
   type CharacterInputState,
   type CharacterWorldBounds,
   type VoxelCharacterControllerOptions,
-} from './VoxelCharacterController';
+} from './VoxelCharacterController.js';
 
 export {
   detectDisconnectedIslands,
   type DetachedVoxel,
   type DetachedVoxelIsland,
   type StructuralIntegrityOptions,
-} from './StructuralIntegritySolver';
+} from './StructuralIntegritySolver.js';

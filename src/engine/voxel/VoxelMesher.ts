@@ -1,7 +1,7 @@
-import { BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { Box3, Color, Vector3 } from '../math';
-import { VOXEL_MAT_DEFAULT, VOXEL_MAT_GLASS } from './VoxelPotatoShader';
+import { BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { Box3, Color, Vector3 } from '../math/index.js';
+import { VOXEL_MAT_DEFAULT, VOXEL_MAT_GLASS } from './VoxelPotatoShader.js';
 
 export const DEFAULT_SUBCHUNK_SIZE = 16;
 

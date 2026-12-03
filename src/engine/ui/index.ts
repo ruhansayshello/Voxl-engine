@@ -4,18 +4,18 @@ export {
   createComputed,
   type SignalSubscriber,
   type Unsubscribe,
-} from './Signal';
+} from './Signal.js';
 
 export {
   UILifecycleScope,
   el,
   type DomChild,
   type DomElementProps,
-} from './DomBuilder';
+} from './DomBuilder.js';
 
 export {
   InGameHud,
   projectWorldToScreen,
   type ScreenProjectionResult,
   type WorldHudMarker,
-} from './InGameHud';
+} from './InGameHud.js';

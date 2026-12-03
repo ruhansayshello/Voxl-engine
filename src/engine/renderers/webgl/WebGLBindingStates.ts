@@ -1,10 +1,10 @@
-import type { BufferAttribute } from '../../core/BufferAttribute';
-import type { BufferGeometry } from '../../core/BufferGeometry';
-import { IntType } from '../../core/constants';
-import type { InstancedBufferAttribute } from '../../core/InstancedBufferAttribute';
-import type { Material } from '../../materials/Material';
-import type { WebGLAttributes } from './WebGLAttributes';
-import type { WebGLProgram } from './WebGLProgram';
+import type { BufferAttribute } from '../../core/BufferAttribute.js';
+import type { BufferGeometry } from '../../core/BufferGeometry.js';
+import { IntType } from '../../core/constants.js';
+import type { InstancedBufferAttribute } from '../../core/InstancedBufferAttribute.js';
+import type { Material } from '../../materials/Material.js';
+import type { WebGLAttributes } from './WebGLAttributes.js';
+import type { WebGLProgram } from './WebGLProgram.js';
 
 export interface InstancedMeshLike {
   isInstancedMesh?: boolean;

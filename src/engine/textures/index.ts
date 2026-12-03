@@ -7,7 +7,7 @@ export {
   UVMapping,
   type DataTextureImage,
   type TextureImage,
-} from './Texture';
-export { CanvasTexture } from './CanvasTexture';
-export { DataTexture } from './DataTexture';
-export { DepthTexture } from './DepthTexture';
+} from './Texture.js';
+export { CanvasTexture } from './CanvasTexture.js';
+export { DataTexture } from './DataTexture.js';
+export { DepthTexture } from './DepthTexture.js';

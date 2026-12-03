@@ -1,8 +1,8 @@
-import { Matrix4, Ray, Sphere, Vector3 } from '../math';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { Float32BufferAttribute } from '../core/BufferAttribute';
-import { Mesh, type BufferGeometryLike, type MaterialLike, type RaycasterLike } from '../core/Mesh';
-import { LineBasicMaterial } from '../materials/LineBasicMaterial';
+import { Matrix4, Ray, Sphere, Vector3 } from '../math/index.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { Float32BufferAttribute } from '../core/BufferAttribute.js';
+import { Mesh, type BufferGeometryLike, type MaterialLike, type RaycasterLike } from '../core/Mesh.js';
+import { LineBasicMaterial } from '../materials/LineBasicMaterial.js';
 
 const _start = new Vector3();
 const _end = new Vector3();

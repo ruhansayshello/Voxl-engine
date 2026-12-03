@@ -1,10 +1,10 @@
-import { Matrix4 } from '../math';
-import { Float32BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { Mesh } from '../core/Mesh';
-import { Object3D } from '../core/Object3D';
-import type { Material } from '../materials/Material';
-import type { RenderCameraLike, WebGLRenderer } from '../renderers/WebGLRenderer';
+import { Matrix4 } from '../math/index.js';
+import { Float32BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { Mesh } from '../core/Mesh.js';
+import { Object3D } from '../core/Object3D.js';
+import type { Material } from '../materials/Material.js';
+import type { RenderCameraLike, WebGLRenderer } from '../renderers/WebGLRenderer.js';
 
 function createScreenTriangleGeometry(): BufferGeometry {
   const geometry = new BufferGeometry();

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src/engine",
+    "declaration": true,
+    "sourceMap": true,
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "types": []
+  },
+  "include": ["src/engine/**/*"],
+  "exclude": ["src/engine/**/*.test.ts", "dist", "node_modules"]
+}

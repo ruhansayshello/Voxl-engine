@@ -4,14 +4,14 @@
  * cleanly against our custom engine without pulling `three` core into the bundle.
  */
 
-import { Color, Matrix4, Quaternion, Vector3 } from '../math';
-import { BufferAttribute, Float32BufferAttribute, type TypedArray } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { Mesh } from '../core/Mesh';
-import { Object3D } from '../core/Object3D';
-import { LineBasicMaterial } from '../materials/LineBasicMaterial';
-import { LineSegments } from '../objects/LineSegments';
-import { Texture } from '../textures/Texture';
+import { Color, Matrix4, Quaternion, Vector3 } from '../math/index.js';
+import { BufferAttribute, Float32BufferAttribute, type TypedArray } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { Mesh } from '../core/Mesh.js';
+import { Object3D } from '../core/Object3D.js';
+import { LineBasicMaterial } from '../materials/LineBasicMaterial.js';
+import { LineSegments } from '../objects/LineSegments.js';
+import { Texture } from '../textures/Texture.js';
 import {
   AttachedBindMode,
   InterpolateDiscrete,
@@ -19,7 +19,7 @@ import {
   LoopOnce,
   LoopPingPong,
   LoopRepeat,
-} from '../constants';
+} from '../constants.js';
 
 const _offsetMatrix = new Matrix4();
 const _identityMatrix = new Matrix4();

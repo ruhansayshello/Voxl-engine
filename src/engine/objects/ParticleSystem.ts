@@ -1,7 +1,7 @@
-import { BoxGeometry } from '../geometries/Geometries';
-import { MeshBasicMaterial } from '../materials/MeshBasicMaterial';
-import { Color, Matrix4, Quaternion, Vector3, type ColorRepresentation } from '../math';
-import { InstancedMesh } from './InstancedMesh';
+import { BoxGeometry } from '../geometries/Geometries.js';
+import { MeshBasicMaterial } from '../materials/MeshBasicMaterial.js';
+import { Color, Matrix4, Quaternion, Vector3, type ColorRepresentation } from '../math/index.js';
+import { InstancedMesh } from './InstancedMesh.js';
 
 export interface VoxelParticleSystemOptions {
   maxParticles?: number;

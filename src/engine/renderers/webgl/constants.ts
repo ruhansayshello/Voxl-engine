@@ -42,4 +42,4 @@ export {
   PCFShadowMap,
   PCFSoftShadowMap,
   VSMShadowMap,
-} from '../../constants';
+} from '../../constants.js';

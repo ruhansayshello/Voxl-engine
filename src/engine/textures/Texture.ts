@@ -1,6 +1,6 @@
-import { Matrix3, NoColorSpace, Vector2, type ColorSpace } from '../math';
-import { EventDispatcher } from '../core/EventDispatcher';
-import { generateUUID } from '../core/Object3D';
+import { Matrix3, NoColorSpace, Vector2, type ColorSpace } from '../math/index.js';
+import { EventDispatcher } from '../core/EventDispatcher.js';
+import { generateUUID } from '../core/Object3D.js';
 import {
   ClampToEdgeWrapping,
   CubeReflectionMapping,
@@ -11,7 +11,7 @@ import {
   RGBAFormat,
   UnsignedByteType,
   UVMapping,
-} from '../constants';
+} from '../constants.js';
 
 export {
   UVMapping,

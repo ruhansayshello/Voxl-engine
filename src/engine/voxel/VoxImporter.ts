@@ -1,6 +1,6 @@
-import type { BufferGeometry } from '../core/BufferGeometry';
-import { buildVoxelChunkGeometry, type VoxelMesherPaletteEntry } from './VoxelMesher';
-import { VOXEL_MAT_DEFAULT } from './VoxelPotatoShader';
+import type { BufferGeometry } from '../core/BufferGeometry.js';
+import { buildVoxelChunkGeometry, type VoxelMesherPaletteEntry } from './VoxelMesher.js';
+import { VOXEL_MAT_DEFAULT } from './VoxelPotatoShader.js';
 
 export interface VoxModelVoxel {
   x: number;

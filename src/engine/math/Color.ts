@@ -8,8 +8,8 @@ import {
   SRGBToLinear,
   type ColorSpace,
   type Vector3Like,
-} from './constants';
-import type { Matrix3 } from './Matrix3';
+} from './constants.js';
+import type { Matrix3 } from './Matrix3.js';
 
 export interface HSL {
   h: number;

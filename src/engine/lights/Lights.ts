@@ -1,6 +1,6 @@
-import { Color, Matrix4, Vector2, type ColorRepresentation } from '../math';
-import { Object3D } from '../core/Object3D';
-import { OrthographicCamera, PerspectiveCamera, type Camera } from '../cameras/Camera';
+import { Color, Matrix4, Vector2, type ColorRepresentation } from '../math/index.js';
+import { Object3D } from '../core/Object3D.js';
+import { OrthographicCamera, PerspectiveCamera, type Camera } from '../cameras/Camera.js';
 
 export class LightShadow<TCamera extends Camera = Camera> {
   camera: TCamera;

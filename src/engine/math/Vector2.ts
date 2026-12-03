@@ -1,5 +1,5 @@
-import { clamp, type BufferAttributeLike, type Vector2Like } from './constants';
-import type { Matrix3 } from './Matrix3';
+import { clamp, type BufferAttributeLike, type Vector2Like } from './constants.js';
+import type { Matrix3 } from './Matrix3.js';
 
 export class Vector2 {
   readonly isVector2 = true;

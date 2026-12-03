@@ -3,7 +3,7 @@ import {
   type BufferAttributeJSON,
   type TypedArray,
   type TypedArrayConstructor,
-} from './BufferAttribute';
+} from './BufferAttribute.js';
 
 export interface InstancedBufferAttributeJSON extends BufferAttributeJSON {
   meshPerAttribute: number;

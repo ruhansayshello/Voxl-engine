@@ -1,24 +1,24 @@
-import { LinearSRGBColorSpace, SRGBColorSpace } from '../../math';
-import { BackSide, DoubleSide } from '../../core/constants';
-import type { Material } from '../../materials/Material';
-import type { LineBasicMaterial } from '../../materials/LineBasicMaterial';
-import type { MeshBasicMaterial } from '../../materials/MeshBasicMaterial';
-import type { MeshLambertMaterial } from '../../materials/MeshLambertMaterial';
+import { LinearSRGBColorSpace, SRGBColorSpace } from '../../math/index.js';
+import { BackSide, DoubleSide } from '../../core/constants.js';
+import type { Material } from '../../materials/Material.js';
+import type { LineBasicMaterial } from '../../materials/LineBasicMaterial.js';
+import type { MeshBasicMaterial } from '../../materials/MeshBasicMaterial.js';
+import type { MeshLambertMaterial } from '../../materials/MeshLambertMaterial.js';
 import type {
   MeshPhongMaterial,
   MeshPhysicalMaterial,
   MeshStandardMaterial,
   SpriteMaterial,
-} from '../../materials/ExtendedMaterials';
-import type { PointsMaterial } from '../../materials/PointsMaterial';
-import type { ShaderMaterial } from '../../materials/ShaderMaterial';
-import type { Fog } from '../../scenes/Fog';
-import type { FogExp2 } from '../../scenes/FogExp2';
+} from '../../materials/ExtendedMaterials.js';
+import type { PointsMaterial } from '../../materials/PointsMaterial.js';
+import type { ShaderMaterial } from '../../materials/ShaderMaterial.js';
+import type { Fog } from '../../scenes/Fog.js';
+import type { FogExp2 } from '../../scenes/FogExp2.js';
 import {
   WebGLProgram,
   type ProgramParameters,
   type ProgramRendererLike,
-} from './WebGLProgram';
+} from './WebGLProgram.js';
 
 export interface LightsSummary {
   numDirLights: number;

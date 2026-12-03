@@ -1,5 +1,5 @@
-import { Matrix3, Matrix4, Vector2, Vector3 } from '../math';
-import { FloatType, StaticDrawUsage } from './constants';
+import { Matrix3, Matrix4, Vector2, Vector3 } from '../math/index.js';
+import { FloatType, StaticDrawUsage } from './constants.js';
 
 export type TypedArray =
   | Float32Array

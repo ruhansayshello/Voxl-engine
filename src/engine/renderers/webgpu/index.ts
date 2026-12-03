@@ -14,7 +14,7 @@ export {
   type GPUQueueLike,
   type GPUShaderModuleLike,
   type WebGPUComputeKernel,
-} from './WebGPUCompute';
+} from './WebGPUCompute.js';
 
 export {
   VOXEL_SURFACE_WGSL,
@@ -25,4 +25,4 @@ export {
   type CreateBestRendererOptions,
   type WebGPUInfo,
   type WebGPURendererParameters,
-} from './WebGPURenderer';
+} from './WebGPURenderer.js';

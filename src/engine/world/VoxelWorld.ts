@@ -1,7 +1,7 @@
-import { Vector3 } from '../math/Vector3';
-import { Quaternion } from '../math/Quaternion';
-import type { Vector3Like, Vector4Like } from '../math/constants';
-import { perfProfiler } from '../perf/PerfProfiler';
+import { Vector3 } from '../math/Vector3.js';
+import { Quaternion } from '../math/Quaternion.js';
+import type { Vector3Like, Vector4Like } from '../math/constants.js';
+import { perfProfiler } from '../perf/PerfProfiler.js';
 
 export const DEFAULT_MAX_CHUNKS = 512;
 export const DEFAULT_MAX_BODIES = 256;

@@ -1,4 +1,4 @@
-import { Vector4 } from '../../math';
+import { Vector4 } from '../../math/index.js';
 import {
   AddEquation,
   AdditiveBlending,
@@ -32,9 +32,9 @@ import {
   SubtractEquation,
   SubtractiveBlending,
   ZeroFactor,
-} from '../../core/constants';
-import type { Material } from '../../materials/Material';
-import { CullFaceBack, CullFaceFront, CullFaceFrontBack, CullFaceNone } from './constants';
+} from '../../core/constants.js';
+import type { Material } from '../../materials/Material.js';
+import { CullFaceBack, CullFaceFront, CullFaceFrontBack, CullFaceNone } from './constants.js';
 
 export class WebGLState {
   private gl: WebGL2RenderingContext;

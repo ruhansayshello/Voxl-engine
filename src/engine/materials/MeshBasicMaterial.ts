@@ -1,6 +1,6 @@
-import { Color, Euler, type ColorRepresentation } from '../math';
-import { MultiplyOperation } from '../core/constants';
-import { Material, type MaterialParameters, type TextureLike } from './Material';
+import { Color, Euler, type ColorRepresentation } from '../math/index.js';
+import { MultiplyOperation } from '../core/constants.js';
+import { Material, type MaterialParameters, type TextureLike } from './Material.js';
 
 export interface MeshBasicMaterialParameters extends MaterialParameters {
   color?: ColorRepresentation;

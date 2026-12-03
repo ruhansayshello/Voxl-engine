@@ -1,6 +1,6 @@
-import type { WebGLRenderer } from '../renderers/WebGLRenderer';
-import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget';
-export { FullScreenQuad } from './FullScreenQuad';
+import type { WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import type { WebGLRenderTarget } from '../renderers/WebGLRenderTarget.js';
+export { FullScreenQuad } from './FullScreenQuad.js';
 
 export class Pass {
   enabled = true;

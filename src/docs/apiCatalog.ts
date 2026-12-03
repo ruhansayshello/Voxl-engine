@@ -208,16 +208,18 @@ batcher.update(null, camera, renderer, scene);`,
   },
   {
     id: 'voxel-potato-shader',
-    name: 'VoxelPotatoShader & VoxelSilhouetteShadows',
+    name: 'VoxelPotatoShader, Shadows & Light Volumes',
     path: 'src/engine/voxel/VoxelPotatoShader.ts',
     category: 'voxel',
     summary:
-      'Single-pass stylized voxel shader featuring a 7-material uniform palette, 3-band cel shading, hemisphere AO, cubic Fresnel rim highlights, distance fog, GPU LOD, and event-driven VoxelSilhouetteShadows.',
+      'Single-pass stylized voxel shader, event-driven VoxelSilhouetteShadows, and zero-raymarch SilhouetteLightVolumes (volumetric GodRayShaftMesh sunbeams, stained-glass floor projection, and 1-bounce fake GI).',
     exports: [
       'createVoxelPotatoMaterial',
       'createDefaultVoxelMaterialPalette',
       'setVoxelMaterialPaletteEntry',
       'VoxelSilhouetteShadows',
+      'SilhouetteLightVolumes',
+      'GodRayShaftMesh',
       'VOXEL_GRAPHICS_PRESETS',
     ],
     snippet: `import { createVoxelPotatoMaterial, setVoxelMaterialPaletteEntry, VOXEL_MAT_METAL } from '@voxl';

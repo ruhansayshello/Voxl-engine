@@ -1,5 +1,5 @@
-import type { Matrix4Like, Vector2Like } from './constants';
-import type { Vector3 } from './Vector3';
+import type { Matrix4Like, Vector2Like } from './constants.js';
+import type { Vector3 } from './Vector3.js';
 
 export class Matrix3 {
   readonly isMatrix3 = true;

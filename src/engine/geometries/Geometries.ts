@@ -1,6 +1,6 @@
-import { Vector2, Vector3 } from '../math';
-import { Float32BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry } from '../core/BufferGeometry';
+import { Vector2, Vector3 } from '../math/index.js';
+import { Float32BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
 
 export class BoxGeometry extends BufferGeometry {
   override type = 'BoxGeometry';

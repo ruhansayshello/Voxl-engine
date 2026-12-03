@@ -7,8 +7,8 @@ import {
   type Frustum,
   type Matrix4Like,
   type Vector3Like,
-} from '../math';
-import { EventDispatcher, type DispatchEvent } from './EventDispatcher';
+} from '../math/index.js';
+import { EventDispatcher, type DispatchEvent } from './EventDispatcher.js';
 
 export class Layers {
   mask = 1 | 0;

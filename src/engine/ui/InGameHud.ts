@@ -1,5 +1,5 @@
-import { Vector3 } from '../math/Vector3';
-import type { RenderCameraLike } from '../renderers/WebGLRenderer';
+import { Vector3 } from '../math/Vector3.js';
+import type { RenderCameraLike } from '../renderers/WebGLRenderer.js';
 
 export interface ScreenProjectionResult {
   /** Screen X coordinate in CSS pixels [0..viewportWidth] */

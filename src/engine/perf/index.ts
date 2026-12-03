@@ -1,7 +1,7 @@
-export { PerfProfiler, perfProfiler, type PerfSnapshot } from './PerfProfiler';
+export { PerfProfiler, perfProfiler, type PerfSnapshot } from './PerfProfiler.js';
 export {
   DynamicResolutionScaler,
   type DynamicResolutionScalerOptions,
   type DynamicResolutionUpdateResult,
-} from './DynamicResolutionScaler';
+} from './DynamicResolutionScaler.js';
 

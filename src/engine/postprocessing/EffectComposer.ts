@@ -1,11 +1,11 @@
-import { Vector2 } from '../math';
-import { Clock } from '../core/Clock';
-import { HalfFloatType, LinearFilter, RGBAFormat } from '../renderers/webgl/constants';
-import type { WebGLRenderer } from '../renderers/WebGLRenderer';
-import { WebGLRenderTarget } from '../renderers/WebGLRenderTarget';
-import { CopyShader } from './CopyShader';
-import type { Pass } from './Pass';
-import { ShaderPass } from './ShaderPass';
+import { Vector2 } from '../math/index.js';
+import { Clock } from '../core/Clock.js';
+import { HalfFloatType, LinearFilter, RGBAFormat } from '../renderers/webgl/constants.js';
+import type { WebGLRenderer } from '../renderers/WebGLRenderer.js';
+import { WebGLRenderTarget } from '../renderers/WebGLRenderTarget.js';
+import { CopyShader } from './CopyShader.js';
+import type { Pass } from './Pass.js';
+import { ShaderPass } from './ShaderPass.js';
 
 export class EffectComposer {
   renderer: WebGLRenderer;

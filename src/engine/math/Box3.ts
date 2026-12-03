@@ -1,7 +1,7 @@
-import type { BufferAttributeLike, Matrix4Like, Vector3Like } from './constants';
-import { Vector3 } from './Vector3';
-import type { Plane } from './Plane';
-import type { Sphere } from './Sphere';
+import type { BufferAttributeLike, Matrix4Like, Vector3Like } from './constants.js';
+import { Vector3 } from './Vector3.js';
+import type { Plane } from './Plane.js';
+import type { Sphere } from './Sphere.js';
 
 export interface Box3ObjectLike {
   matrixWorld: Matrix4Like;

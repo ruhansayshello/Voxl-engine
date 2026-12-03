@@ -1,4 +1,4 @@
-import { Signal, type ReadonlySignal, type Unsubscribe } from './Signal';
+import { Signal, type ReadonlySignal, type Unsubscribe } from './Signal.js';
 
 export interface ComputedSignalHandle<out T> {
   readonly signal: ReadonlySignal<T>;

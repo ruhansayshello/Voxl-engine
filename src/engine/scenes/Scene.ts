@@ -1,12 +1,12 @@
-import { Color, Euler } from '../math';
+import { Color, Euler } from '../math/index.js';
 import {
   Object3D,
   type MaterialLike,
   type Object3DJSON,
   type SerializationMeta,
-} from '../core';
-import type { Fog } from './Fog';
-import type { FogExp2 } from './FogExp2';
+} from '../core/index.js';
+import type { Fog } from './Fog.js';
+import type { FogExp2 } from './FogExp2.js';
 
 export interface TextureLike {
   isTexture?: boolean;

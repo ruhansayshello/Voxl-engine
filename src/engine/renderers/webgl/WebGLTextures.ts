@@ -1,4 +1,4 @@
-import { FloatType } from '../../core/constants';
+import { FloatType } from '../../core/constants.js';
 import {
   ClampToEdgeWrapping,
   HalfFloatType,
@@ -13,10 +13,10 @@ import {
   RepeatWrapping,
   RGBAFormat,
   UnsignedByteType,
-} from './constants';
-import type { WebGLProperties } from './WebGLProperties';
-import type { WebGLState } from './WebGLState';
-import type { TextureBinder } from './WebGLUniforms';
+} from './constants.js';
+import type { WebGLProperties } from './WebGLProperties.js';
+import type { WebGLState } from './WebGLState.js';
+import type { TextureBinder } from './WebGLUniforms.js';
 
 export interface RenderTextureLike {
   isTexture?: boolean;

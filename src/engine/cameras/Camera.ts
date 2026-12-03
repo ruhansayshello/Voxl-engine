@@ -1,6 +1,6 @@
-import { Matrix4, Vector3, WebGLCoordinateSystem, type CoordinateSystem } from '../math';
-import { DEG2RAD } from '../math/MathUtils';
-import { Object3D } from '../core/Object3D';
+import { Matrix4, Vector3, WebGLCoordinateSystem, type CoordinateSystem } from '../math/index.js';
+import { DEG2RAD } from '../math/MathUtils.js';
+import { Object3D } from '../core/Object3D.js';
 
 export interface CameraViewOffset {
   enabled: boolean;

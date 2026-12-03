@@ -1,6 +1,6 @@
-import { Frustum, Matrix4, type Sphere } from '../math';
-import { createWebGLShader } from '../renderers/webgl/WebGLShader';
-import type { RenderCameraLike } from '../renderers/WebGLRenderer';
+import { Frustum, Matrix4, type Sphere } from '../math/index.js';
+import { createWebGLShader } from '../renderers/webgl/WebGLShader.js';
+import type { RenderCameraLike } from '../renderers/WebGLRenderer.js';
 
 const TF_CULL_VERTEX_SHADER = `#version 300 es
 precision highp float;

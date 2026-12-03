@@ -1,5 +1,5 @@
-import { VOXEL_MAT_DEFAULT, VOXEL_MAT_GLASS } from './VoxelPotatoShader';
-import type { VoxelMesherPaletteEntry } from './VoxelMesher';
+import { VOXEL_MAT_DEFAULT, VOXEL_MAT_GLASS } from './VoxelPotatoShader.js';
+import type { VoxelMesherPaletteEntry } from './VoxelMesher.js';
 
 export type VoxelSoundGroup =
   | 'stone'

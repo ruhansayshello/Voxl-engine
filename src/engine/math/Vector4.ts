@@ -4,7 +4,7 @@ import {
   type Matrix4Like,
   type Vector3Like,
   type Vector4Like,
-} from './constants';
+} from './constants.js';
 
 export class Vector4 {
   readonly isVector4 = true;

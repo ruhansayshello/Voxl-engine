@@ -1,6 +1,6 @@
-import { Color, Vector2, Vector3, Vector4, type ColorRepresentation } from '../math';
-import { ShaderMaterial } from '../materials/ShaderMaterial';
-import { VOLUME_WAKE_MAX_SLOTS, type VolumeWakeField } from './VolumeWakeField';
+import { Color, Vector2, Vector3, Vector4, type ColorRepresentation } from '../math/index.js';
+import { ShaderMaterial } from '../materials/ShaderMaterial.js';
+import { VOLUME_WAKE_MAX_SLOTS, type VolumeWakeField } from './VolumeWakeField.js';
 
 export const VOXEL_MAT_DEFAULT = 0;
 export const VOXEL_MAT_GRASS = 1;

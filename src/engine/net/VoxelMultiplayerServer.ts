@@ -12,7 +12,7 @@ import {
   type NetRoomSummary,
   type NetVoxelEdit,
   type ServerToClientMessage,
-} from './protocol.ts';
+} from './protocol.js';
 
 /**
  * Minimal socket interface compatible with both `ws.WebSocket` and unit-test mocks.

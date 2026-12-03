@@ -1,12 +1,30 @@
 {
-  "name": "voxlweb",
-  "private": true,
-  "version": "0.0.0",
+  "name": "voxljs",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript WebGL2 & WebGPU voxel game engine",
   "type": "module",
+  "license": "MIT",
   "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build",
+    "prebuild:lib": "rm -rf dist",
+    "build:lib": "tsc -p tsconfig.lib.json",
     "preview": "vite preview --port=3000 --host=0.0.0.0",
     "start": "node server.ts",
     "clean": "rm -rf dist server.js",

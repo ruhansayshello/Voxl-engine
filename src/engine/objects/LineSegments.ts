@@ -1,9 +1,9 @@
-import { Vector3 } from '../math';
-import { BufferGeometry } from '../core/BufferGeometry';
-import { Float32BufferAttribute } from '../core/BufferAttribute';
-import type { BufferGeometryLike, MaterialLike } from '../core/Mesh';
-import { LineBasicMaterial } from '../materials/LineBasicMaterial';
-import { Line } from './Line';
+import { Vector3 } from '../math/index.js';
+import { BufferGeometry } from '../core/BufferGeometry.js';
+import { Float32BufferAttribute } from '../core/BufferAttribute.js';
+import type { BufferGeometryLike, MaterialLike } from '../core/Mesh.js';
+import { LineBasicMaterial } from '../materials/LineBasicMaterial.js';
+import { Line } from './Line.js';
 
 const _start = new Vector3();
 const _end = new Vector3();

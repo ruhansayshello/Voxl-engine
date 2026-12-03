@@ -1,9 +1,9 @@
-import { DoubleSide, FrontSide } from '../constants';
-import { BufferAttribute, BufferGeometry, Group } from '../core';
-import { ShaderMaterial } from '../materials/ShaderMaterial';
-import { Color, Matrix4, Quaternion, Vector2, Vector3, type ColorRepresentation } from '../math';
-import { InstancedMesh } from '../objects/InstancedMesh';
-import { VOLUME_WAKE_MAX_SLOTS, VolumeWakeField } from './VolumeWakeField';
+import { DoubleSide, FrontSide } from '../constants.js';
+import { BufferAttribute, BufferGeometry, Group } from '../core/index.js';
+import { ShaderMaterial } from '../materials/ShaderMaterial.js';
+import { Color, Matrix4, Quaternion, Vector2, Vector3, type ColorRepresentation } from '../math/index.js';
+import { InstancedMesh } from '../objects/InstancedMesh.js';
+import { VOLUME_WAKE_MAX_SLOTS, VolumeWakeField } from './VolumeWakeField.js';
 
 // ============================================================================
 // RDR2-Inspired Volumetric CloudShaderMaterial

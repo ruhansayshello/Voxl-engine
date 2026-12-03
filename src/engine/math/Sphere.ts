@@ -1,7 +1,7 @@
-import type { Matrix4Like, Vector3Like } from './constants';
-import { Box3 } from './Box3';
-import type { Plane } from './Plane';
-import { Vector3 } from './Vector3';
+import type { Matrix4Like, Vector3Like } from './constants.js';
+import { Box3 } from './Box3.js';
+import type { Plane } from './Plane.js';
+import { Vector3 } from './Vector3.js';
 
 let _scratchBox: Box3 | undefined;
 let _scratchV1: Vector3 | undefined;

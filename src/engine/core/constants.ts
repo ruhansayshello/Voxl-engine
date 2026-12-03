@@ -69,7 +69,7 @@ export {
   ObjectSpaceNormalMap,
   GLSL1,
   GLSL3,
-} from '../constants';
+} from '../constants.js';
 
-import type { GLSL1, GLSL3 } from '../constants';
+import type { GLSL1, GLSL3 } from '../constants.js';
 export type GLSLVersion = typeof GLSL1 | typeof GLSL3 | null;

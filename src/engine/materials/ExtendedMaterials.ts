@@ -1,6 +1,6 @@
-import { Color, Vector2, type ColorRepresentation } from '../math';
-import { Material, type MaterialParameters, type TextureLike } from './Material';
-import { MeshLambertMaterial, type MeshLambertMaterialParameters } from './MeshLambertMaterial';
+import { Color, Vector2, type ColorRepresentation } from '../math/index.js';
+import { Material, type MaterialParameters, type TextureLike } from './Material.js';
+import { MeshLambertMaterial, type MeshLambertMaterialParameters } from './MeshLambertMaterial.js';
 
 export interface MeshStandardMaterialParameters extends MeshLambertMaterialParameters {
   roughness?: number;

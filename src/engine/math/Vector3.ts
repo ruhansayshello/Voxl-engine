@@ -5,11 +5,11 @@ import {
   type Matrix4Like,
   type Vector3Like,
   type Vector4Like,
-} from './constants';
-import type { Color } from './Color';
-import type { Euler } from './Euler';
-import type { Matrix3 } from './Matrix3';
-import { Quaternion } from './Quaternion';
+} from './constants.js';
+import type { Color } from './Color.js';
+import type { Euler } from './Euler.js';
+import type { Matrix3 } from './Matrix3.js';
+import { Quaternion } from './Quaternion.js';
 
 let _vector: Vector3 | undefined;
 let _quaternion: Quaternion | undefined;

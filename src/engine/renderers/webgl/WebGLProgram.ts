@@ -1,5 +1,5 @@
-import { SRGBColorSpace } from '../../math';
-import { GLSL3, type GLSLVersion } from '../../core/constants';
+import { SRGBColorSpace } from '../../math/index.js';
+import { GLSL3, type GLSLVersion } from '../../core/constants.js';
 import {
   ACESFilmicToneMapping,
   BasicShadowMap,
@@ -7,9 +7,9 @@ import {
   LinearToneMapping,
   NoToneMapping,
   ReinhardToneMapping,
-} from './constants';
-import { createWebGLShader, formatShaderLog } from './WebGLShader';
-import { WebGLUniforms } from './WebGLUniforms';
+} from './constants.js';
+import { createWebGLShader, formatShaderLog } from './WebGLShader.js';
+import { WebGLUniforms } from './WebGLUniforms.js';
 
 export interface OnBeforeCompileShader {
   name: string;

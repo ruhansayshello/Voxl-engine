@@ -1,14 +1,14 @@
-export * from './constants';
-export { Clock } from './Clock';
-export { EventDispatcher, type DispatchEvent, type EventListener } from './EventDispatcher';
+export * from './constants.js';
+export { Clock } from './Clock.js';
+export { EventDispatcher, type DispatchEvent, type EventListener } from './EventDispatcher.js';
 export {
   Layers,
   Object3D,
   generateUUID,
   type Object3DJSON,
   type SerializationMeta,
-} from './Object3D';
-export { Group } from './Group';
+} from './Object3D.js';
+export { Group } from './Group.js';
 export {
   BufferAttribute,
   Float32BufferAttribute,
@@ -24,18 +24,18 @@ export {
   type TypedArray,
   type TypedArrayConstructor,
   type UpdateRange,
-} from './BufferAttribute';
+} from './BufferAttribute.js';
 export {
   InstancedBufferAttribute,
   type InstancedBufferAttributeJSON,
-} from './InstancedBufferAttribute';
+} from './InstancedBufferAttribute.js';
 export {
   BufferGeometry,
   type BufferGeometryJSON,
   type DrawRange,
   type GeometryGroup,
   type VoxelChunkMeshData,
-} from './BufferGeometry';
+} from './BufferGeometry.js';
 export {
   Mesh,
   type BufferGeometryLike,
@@ -44,4 +44,4 @@ export {
   type MeshIntersection,
   type MorphAttributeLike,
   type RaycasterLike,
-} from './Mesh';
+} from './Mesh.js';

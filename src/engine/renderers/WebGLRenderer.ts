@@ -13,40 +13,40 @@ import {
   WebGLCoordinateSystem,
   type ColorRepresentation,
   type CoordinateSystem,
-} from '../math';
-import { DEG2RAD } from '../math/MathUtils';
-import { BufferAttribute } from '../core/BufferAttribute';
-import { BufferGeometry, type GeometryGroup } from '../core/BufferGeometry';
-import { LessDepth } from '../core/constants';
-import { Object3D } from '../core/Object3D';
-import { Material } from '../materials/Material';
-import type { MeshBasicMaterial } from '../materials/MeshBasicMaterial';
-import type { MeshLambertMaterial } from '../materials/MeshLambertMaterial';
+} from '../math/index.js';
+import { DEG2RAD } from '../math/MathUtils.js';
+import { BufferAttribute } from '../core/BufferAttribute.js';
+import { BufferGeometry, type GeometryGroup } from '../core/BufferGeometry.js';
+import { LessDepth } from '../core/constants.js';
+import { Object3D } from '../core/Object3D.js';
+import { Material } from '../materials/Material.js';
+import type { MeshBasicMaterial } from '../materials/MeshBasicMaterial.js';
+import type { MeshLambertMaterial } from '../materials/MeshLambertMaterial.js';
 import type {
   MeshPhongMaterial,
   MeshPhysicalMaterial,
   MeshStandardMaterial,
   SpriteMaterial,
-} from '../materials/ExtendedMaterials';
-import type { PointsMaterial } from '../materials/PointsMaterial';
-import { ShaderMaterial } from '../materials/ShaderMaterial';
-import type { Fog } from '../scenes/Fog';
-import type { FogExp2 } from '../scenes/FogExp2';
-import type { Scene } from '../scenes/Scene';
-import { DepthFormat, NearestFilter, NoToneMapping, PCFShadowMap, UnsignedIntType } from './webgl/constants';
-import { DepthTexture } from '../textures/DepthTexture';
-import { WebGLRenderTarget } from './WebGLRenderTarget';
-import { perfProfiler } from '../perf/PerfProfiler';
-import type { DynamicResolutionScaler } from '../perf/DynamicResolutionScaler';
-import type { HorizonOcclusionCuller } from '../voxel/HorizonOcclusionCuller';
-import { WebGLAttributes } from './webgl/WebGLAttributes';
-import { WebGLBackground } from './webgl/WebGLBackground';
-import { WebGLBindingStates, type InstancedMeshLike } from './webgl/WebGLBindingStates';
+} from '../materials/ExtendedMaterials.js';
+import type { PointsMaterial } from '../materials/PointsMaterial.js';
+import { ShaderMaterial } from '../materials/ShaderMaterial.js';
+import type { Fog } from '../scenes/Fog.js';
+import type { FogExp2 } from '../scenes/FogExp2.js';
+import type { Scene } from '../scenes/Scene.js';
+import { DepthFormat, NearestFilter, NoToneMapping, PCFShadowMap, UnsignedIntType } from './webgl/constants.js';
+import { DepthTexture } from '../textures/DepthTexture.js';
+import { WebGLRenderTarget } from './WebGLRenderTarget.js';
+import { perfProfiler } from '../perf/PerfProfiler.js';
+import type { DynamicResolutionScaler } from '../perf/DynamicResolutionScaler.js';
+import type { HorizonOcclusionCuller } from '../voxel/HorizonOcclusionCuller.js';
+import { WebGLAttributes } from './webgl/WebGLAttributes.js';
+import { WebGLBackground } from './webgl/WebGLBackground.js';
+import { WebGLBindingStates, type InstancedMeshLike } from './webgl/WebGLBindingStates.js';
 import {
   WebGLBufferRenderer,
   WebGLIndexedBufferRenderer,
   type MultiDrawExtension,
-} from './webgl/WebGLBufferRenderer';
+} from './webgl/WebGLBufferRenderer.js';
 import {
   buildBuiltinShaderChunks,
   buildBuiltinShaderTemplates,
@@ -54,18 +54,18 @@ import {
   resolveShaderIncludes,
   type OnBeforeCompileShader,
   type WebGLProgram,
-} from './webgl/WebGLProgram';
-import { WebGLPrograms } from './webgl/WebGLPrograms';
-import { WebGLProperties } from './webgl/WebGLProperties';
-import { WebGLRenderLists, type RenderItem } from './webgl/WebGLRenderLists';
-import { WebGLRenderStates, type LightLike, type WebGLRenderState } from './webgl/WebGLRenderStates';
-import { WebGLState } from './webgl/WebGLState';
+} from './webgl/WebGLProgram.js';
+import { WebGLPrograms } from './webgl/WebGLPrograms.js';
+import { WebGLProperties } from './webgl/WebGLProperties.js';
+import { WebGLRenderLists, type RenderItem } from './webgl/WebGLRenderLists.js';
+import { WebGLRenderStates, type LightLike, type WebGLRenderState } from './webgl/WebGLRenderStates.js';
+import { WebGLState } from './webgl/WebGLState.js';
 import {
   WebGLTextures,
   type RenderTargetLike,
   type RenderTextureLike,
-} from './webgl/WebGLTextures';
-import { WebGLUniforms, type UniformNode } from './webgl/WebGLUniforms';
+} from './webgl/WebGLTextures.js';
+import { WebGLUniforms, type UniformNode } from './webgl/WebGLUniforms.js';
 
 export interface WebGLRendererParameters {
   canvas?: HTMLCanvasElement;

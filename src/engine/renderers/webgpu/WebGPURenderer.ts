@@ -16,21 +16,21 @@ import {
   Vector3,
   WebGPUCoordinateSystem,
   type ColorRepresentation,
-} from '../../math';
-import type { BufferGeometry } from '../../core/BufferGeometry';
-import { BackSide, DoubleSide } from '../../core/constants';
-import type { Object3D } from '../../core/Object3D';
-import type { Material } from '../../materials/Material';
-import type { Fog } from '../../scenes/Fog';
-import type { FogExp2 } from '../../scenes/FogExp2';
-import type { Scene } from '../../scenes/Scene';
+} from '../../math/index.js';
+import type { BufferGeometry } from '../../core/BufferGeometry.js';
+import { BackSide, DoubleSide } from '../../core/constants.js';
+import type { Object3D } from '../../core/Object3D.js';
+import type { Material } from '../../materials/Material.js';
+import type { Fog } from '../../scenes/Fog.js';
+import type { FogExp2 } from '../../scenes/FogExp2.js';
+import type { Scene } from '../../scenes/Scene.js';
 import {
   WebGLRenderer,
   type RenderCameraLike,
   type RenderableObjectLike,
   type WebGLRendererParameters,
-} from '../WebGLRenderer';
-import type { LightLike } from '../webgl/WebGLRenderStates';
+} from '../WebGLRenderer.js';
+import type { LightLike } from '../webgl/WebGLRenderStates.js';
 import {
   GPUBufferUsageFlags,
   VOXEL_FRUSTUM_CULL_WGSL,
@@ -39,7 +39,7 @@ import {
   type GPUBufferLike,
   type GPUDeviceLike,
   type WebGPUComputeKernel,
-} from './WebGPUCompute';
+} from './WebGPUCompute.js';
 
 interface GPUAdapterLike {
   requestDevice(descriptor?: unknown): Promise<GPUDeviceLike | null>;

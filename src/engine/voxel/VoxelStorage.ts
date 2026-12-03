@@ -217,9 +217,19 @@ export function deserializeVoxelEdits(bytes: Uint8Array): StoredVoxelEdit[] {
   return out;
 }
 
+interface NodeBufferLike {
+  from(arrayBuffer: ArrayBufferLike, byteOffset?: number, length?: number): { toString(encoding: 'base64'): string };
+  from(data: string, encoding: 'base64'): Uint8Array;
+}
+
+function getNodeBuffer(): NodeBufferLike | undefined {
+  return (globalThis as unknown as { Buffer?: NodeBufferLike }).Buffer;
+}
+
 function bytesToBase64(bytes: Uint8Array): string {
-  if (typeof Buffer !== 'undefined') {
-    return Buffer.from(bytes.buffer, bytes.byteOffset, bytes.byteLength).toString('base64');
+  const nodeBuffer = getNodeBuffer();
+  if (nodeBuffer !== undefined) {
+    return nodeBuffer.from(bytes.buffer, bytes.byteOffset, bytes.byteLength).toString('base64');
   }
   let bin = '';
   for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
@@ -227,8 +237,9 @@ function bytesToBase64(bytes: Uint8Array): string {
 }
 
 function base64ToBytes(b64: string): Uint8Array {
-  if (typeof Buffer !== 'undefined') {
-    const buf = Buffer.from(b64, 'base64');
+  const nodeBuffer = getNodeBuffer();
+  if (nodeBuffer !== undefined) {
+    const buf = nodeBuffer.from(b64, 'base64');
     return new Uint8Array(buf.buffer, buf.byteOffset, buf.byteLength);
   }
   const bin = atob(b64);

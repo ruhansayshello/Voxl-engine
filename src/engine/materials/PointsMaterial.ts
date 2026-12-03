@@ -1,5 +1,5 @@
-import { Color, type ColorRepresentation } from '../math';
-import { Material, type MaterialParameters, type TextureLike } from './Material';
+import { Color, type ColorRepresentation } from '../math/index.js';
+import { Material, type MaterialParameters, type TextureLike } from './Material.js';
 
 export interface PointsMaterialParameters extends MaterialParameters {
   color?: ColorRepresentation;

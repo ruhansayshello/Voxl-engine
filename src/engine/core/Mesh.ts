@@ -8,9 +8,9 @@ import {
   Vector3,
   type BufferAttributeLike,
   type Frustum,
-} from '../math';
-import { MeshBasicMaterial } from '../materials/MeshBasicMaterial';
-import { BufferGeometry, type GeometryGroup } from './BufferGeometry';
+} from '../math/index.js';
+import { MeshBasicMaterial } from '../materials/MeshBasicMaterial.js';
+import { BufferGeometry, type GeometryGroup } from './BufferGeometry.js';
 import {
   BackSide,
   DoubleSide,
@@ -18,8 +18,8 @@ import {
   TriangleFanDrawMode,
   TriangleStripDrawMode,
   TrianglesDrawMode,
-} from './constants';
-import { Object3D } from './Object3D';
+} from './constants.js';
+import { Object3D } from './Object3D.js';
 
 export {
   BackSide,

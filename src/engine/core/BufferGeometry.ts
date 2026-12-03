@@ -1,4 +1,4 @@
-import { Box3, Matrix3, Matrix4, Quaternion, Sphere, Vector3 } from '../math';
+import { Box3, Matrix3, Matrix4, Quaternion, Sphere, Vector3 } from '../math/index.js';
 import {
   BufferAttribute,
   Float32BufferAttribute,
@@ -6,10 +6,10 @@ import {
   Uint32BufferAttribute,
   type BufferAttributeJSON,
   type TypedArray,
-} from './BufferAttribute';
-import { DynamicDrawUsage, StaticDrawUsage } from './constants';
-import { EventDispatcher } from './EventDispatcher';
-import { generateUUID } from './Object3D';
+} from './BufferAttribute.js';
+import { DynamicDrawUsage, StaticDrawUsage } from './constants.js';
+import { EventDispatcher } from './EventDispatcher.js';
+import { generateUUID } from './Object3D.js';
 
 export interface GeometryGroup {
   start: number;
